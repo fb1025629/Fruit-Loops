@@ -1,0 +1,14 @@
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\bin\Debug\net8.0\Fruit-Loops.exe
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\bin\Debug\net8.0\Fruit-Loops.deps.json
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\bin\Debug\net8.0\Fruit-Loops.runtimeconfig.json
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\bin\Debug\net8.0\Fruit-Loops.dll
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\bin\Debug\net8.0\Fruit-Loops.pdb
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\obj\Debug\net8.0\Fruit-Loops.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\obj\Debug\net8.0\Fruit-Loops.AssemblyInfoInputs.cache
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\obj\Debug\net8.0\Fruit-Loops.AssemblyInfo.cs
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\obj\Debug\net8.0\Fruit-Loops.csproj.CoreCompileInputs.cache
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\obj\Debug\net8.0\Fruit-Loops.dll
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\obj\Debug\net8.0\refint\Fruit-Loops.dll
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\obj\Debug\net8.0\Fruit-Loops.pdb
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\obj\Debug\net8.0\Fruit-Loops.genruntimeconfig.cache
+C:\Users\finnb\OneDrive\Desktop\cis- 120\Fruits loops\Fruit-Loops\obj\Debug\net8.0\ref\Fruit-Loops.dll
